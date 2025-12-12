@@ -111,7 +111,7 @@ int main() {
 			cout << "You need to do better on your quizes!" << endl;
 		}
 		else {
-			cout << "YOu did great on your quizes!" << endl;
+			cout << "You did great on your quizes!" << endl;
 		}
 	}
 
